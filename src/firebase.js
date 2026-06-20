@@ -2,7 +2,7 @@ import { initializeApp } from "firebase/app";
 import { getAuth } from "firebase/auth";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyAKrkLE9oXxpshrGx15aSWMDI0Sc11-GqA",
+  apiKey: "process.env.REACT_APP_FIREBASE_API_KEY",
   authDomain: "weather-app-b45ec.firebaseapp.com",
   projectId: "weather-app-b45ec",
   storageBucket: "weather-app-b45ec.firebasestorage.app",
